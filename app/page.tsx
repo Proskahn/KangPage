@@ -77,6 +77,7 @@ export default function Home() {
           <p>
             <strong>Profiles:</strong>{" "}
             <a href="https://orcid.org/0009-0009-8694-1947">ORCID</a>,{" "}
+            <a href="https://scholar.google.com/citations?hl=en&user=VeKARvgAAAAJ">Google Scholar</a>,{" "}
             {/* <a href="#publications">publications</a> */}
           </p>
         </div>
