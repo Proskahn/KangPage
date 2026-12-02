@@ -101,7 +101,7 @@ export default function Home() {
             .
           </li>
           <li>
-            I present our work 'Simulation of AEM electroluzer with OpenFOAM and optimization' at WCCM ECCOMAS 2026, Munich.
+            I present our work 'Simulation of AEM electrolyzer with OpenFOAM and optimization' at WCCM ECCOMAS 2026, Munich. The paper has been accepted and the DOI will be available soon.
           </li>
 
         </ul>
@@ -115,25 +115,16 @@ export default function Home() {
         <p>
           I am Zhuang Kang (康庄), a PhD candidate in computer science department at Leiden
           University, supervised by Yingjie Fan and Thomas Bäck. I also work with Michael Emmerich from
-          University of Jyväskylä.
+          University of Jyväskylä. I am funded by HyPro, a Dutch hydrogen research project, where my 
+          delieverable is 'a digital twin of electrolyzer'. 
         </p>
         <p>
-          I work on HyPro, a Dutch hydrogen research project, where my delieverable is 'a digital
-          twin of electrolyzer'. My current plan is developing a high-fidelity simulation
-          model of electrolyzers and then using multi-objective optimization to find its optimal design and control parameters.
-        </p>
-        <p>My research focuses on:</p>
-        <ol>
-          <li>
-            simulation and black-box optimization of electrolyzers.
-          </li>
-          <li>optimal control of hydrogen energy systems.</li>
+          My research focuses on CFD simulation and optimization(mostly black-box optimization algorithms, 
+          such as Bayesian Optimization and CMA-ES) of different complex systems, for example electrolyzer and its components.
+        <p>
 
-        </ol>
-        <ul>
-        </ul>
         <p> I have a background in mathematics and now work at the intersection of
-          modeling and optimization of energy systems. Before joining Leiden Univerisity, 
+          simulation and optimization. Before joining Leiden Univerisity, 
           I studied at Sichuan University and Universität Münster for my B.Sc. and M.Sc. in mathematics, respectively.
           Besides study, I also worked at ABB AG(Mannheim) Optimization&Control group 
           where my focus was simulation and optimal control of energy systems.</p>
