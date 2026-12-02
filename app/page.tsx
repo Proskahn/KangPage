@@ -93,15 +93,15 @@ export default function Home() {
             My supervised master thesis, "Energy Management for Hydrogen Refueling Stations: A Synergistic Approach of Cascade Compression Architecture and Deep Reinforcement Learning" by Dunxiang Lu, has been accepted by International Journal of Hydrogen Energy.
           </li>
           <li>
-            Our review paper, “A Review of Model-Based Optimization for Hydrogen
-            Refueling Stations,” was published by Springer in June 2026. {" "}
+            Our review paper, "A Review of Model-Based Optimization for Hydrogen
+            Refueling Stations,"" was published by Springer in June 2026. {" "}
             <a href="https://link.springer.com/chapter/10.1007/978-3-032-21893-3_17">
               Link
             </a>
             .
           </li>
           <li>
-            I present our work 'Simulation of AEM electrolyzer with OpenFOAM and optimization' at WCCM ECCOMAS 2026, Munich. The paper has been accepted and the DOI will be available soon.
+            I present our work "Simulation of AEM electrolyzer with OpenFOAM and optimization" at WCCM ECCOMAS 2026, Munich. The paper has been accepted and the DOI will be available soon.
           </li>
 
         </ul>
@@ -116,17 +116,17 @@ export default function Home() {
           I am Zhuang Kang (康庄), a PhD candidate in computer science department at Leiden
           University, supervised by Yingjie Fan and Thomas Bäck. I also work with Michael Emmerich from
           University of Jyväskylä. I am funded by HyPro, a Dutch hydrogen research project, where my 
-          delieverable is 'a digital twin of electrolyzer'. 
+          deliverable is 'a digital twin of electrolyzer'. 
         </p>
         <p>
-          My research focuses on CFD simulation and optimization(mostly black-box optimization algorithms, 
+          My research focuses on CFD simulation and optimization (mostly black-box optimization algorithms, 
           such as Bayesian Optimization and CMA-ES) of different complex systems, for example electrolyzer and its components.
-        <p>
+        </p>
 
         <p> I have a background in mathematics and now work at the intersection of
-          simulation and optimization. Before joining Leiden Univerisity, 
+          simulation and optimization. Before joining Leiden University, 
           I studied at Sichuan University and Universität Münster for my B.Sc. and M.Sc. in mathematics, respectively.
-          Besides study, I also worked at ABB AG(Mannheim) Optimization&Control group 
+          Besides study, I also worked at ABB AG (Mannheim) Optimization & Control group 
           where my focus was simulation and optimal control of energy systems.</p>
       </section>
 
