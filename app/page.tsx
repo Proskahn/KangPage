@@ -119,8 +119,7 @@ export default function Home() {
           deliverable is 'a digital twin of electrolyzer'. 
         </p>
         <p>
-          My research focuses on CFD simulation and optimization (mostly black-box optimization algorithms, 
-          such as Bayesian Optimization and CMA-ES) of different complex systems, for example electrolyzer and its components.
+          My research focuses on CFD simulation and optimization of different complex systems, for example electrolyzer and its components.
         </p>
 
         <p> I have a background in mathematics and now work at the intersection of
